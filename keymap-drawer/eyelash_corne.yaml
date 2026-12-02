@@ -48,7 +48,7 @@ layers:
   - SPACE
   - ↵
   - SYM
-  - HYP
+  - {t: ⌥, h: aero}
   COLEMAK:
   - ⇥
   - Q
@@ -97,7 +97,7 @@ layers:
   - SPACE
   - ↵
   - SYM
-  - HYP
+  - {t: ⌥, h: aero}
   NUM:
   - {t: ▽, type: trans}
   - '1'
@@ -113,18 +113,18 @@ layers:
   - '0'
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - WS1
-  - WS2
-  - WS3
-  - WS4
-  - WS5
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - WS6
-  - WS7
-  - WS8
-  - WS9
+  - ''
+  - ''
+  - ''
+  - ''
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -198,24 +198,24 @@ layers:
   - {t: ▽, type: trans}
   NAV:
   - {t: ▽, type: trans}
-  - Alt+1
-  - Alt+2
-  - Alt+3
-  - Alt+R
-  - Alt+T
+  - {t: ws 1, h: ⇧ move}
+  - {t: ws 2, h: ⇧ move}
+  - {t: ws 3, h: ⇧ move}
+  - {t: ws R, h: ⇧ move}
+  - {t: ws T, h: ⇧ move}
   - {t: ▽, type: trans}
-  - Alt+0
+  - {t: ws 0, h: ⇧ move}
   - Home
   - ↑
-  - Alt+O
-  - Alt+P
+  - {t: ws O, h: ⇧ move}
+  - {t: ws P, h: ⇧ move}
   - ⌦
   - {t: ▽, type: trans}
-  - Alt+⇥
-  - Alt+S
-  - {t: ▽, type: trans}
-  - Alt+,
-  - Alt+SLASH
+  - {t: ws ⇄, h: back}
+  - {t: ws S, h: ⇧ move}
+  - ''
+  - accord
+  - tiles
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -224,17 +224,17 @@ layers:
   - ↓
   - →
   - PgU
-  - Alt+⌫
+  - ⌥⌫ word
   - {t: ▽, type: trans}
-  - Alt+-
-  - Alt+=
-  - Alt+C
-  - Alt+Sft+⇥
-  - Alt+B
+  - rsz -
+  - rsz +
+  - {t: ws C, h: ⇧ move}
+  - {t: ws→mon, h: next}
+  - {t: ws B, h: ⇧ move}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - Alt+N
-  - Alt+M
+  - {t: ws N, h: ⇧ move}
+  - {t: ws M, h: ⇧ move}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
