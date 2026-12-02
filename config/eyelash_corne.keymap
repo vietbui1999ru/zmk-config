@@ -48,54 +48,6 @@
     };
 
     macros {
-        // Native Hyper macro — right outer thumb sends this directly
-        // Karabiner kept only for scroll-wheel (Ctrl + mouse motion)
-        hyper: hyper_key {
-            compatible = "zmk,behavior-macro";
-            #binding-cells = <0>;
-            bindings
-                = <&macro_press &kp LCTRL &kp LALT &kp LGUI &kp LSHFT>
-                , <&macro_pause_for_release>
-                , <&macro_release &kp LCTRL &kp LALT &kp LGUI &kp LSHFT>;
-        };
-
-        aero_1: aero_1 { compatible = "zmk,behavior-macro"; #binding-cells = <0>;
-            bindings = <&macro_press &kp LCTRL &kp LALT &kp LGUI &kp LSHFT>
-                      , <&macro_tap &kp N1>
-                      , <&macro_release &kp LCTRL &kp LALT &kp LGUI &kp LSHFT>; };
-        aero_2: aero_2 { compatible = "zmk,behavior-macro"; #binding-cells = <0>;
-            bindings = <&macro_press &kp LCTRL &kp LALT &kp LGUI &kp LSHFT>
-                      , <&macro_tap &kp N2>
-                      , <&macro_release &kp LCTRL &kp LALT &kp LGUI &kp LSHFT>; };
-        aero_3: aero_3 { compatible = "zmk,behavior-macro"; #binding-cells = <0>;
-            bindings = <&macro_press &kp LCTRL &kp LALT &kp LGUI &kp LSHFT>
-                      , <&macro_tap &kp N3>
-                      , <&macro_release &kp LCTRL &kp LALT &kp LGUI &kp LSHFT>; };
-        aero_4: aero_4 { compatible = "zmk,behavior-macro"; #binding-cells = <0>;
-            bindings = <&macro_press &kp LCTRL &kp LALT &kp LGUI &kp LSHFT>
-                      , <&macro_tap &kp N4>
-                      , <&macro_release &kp LCTRL &kp LALT &kp LGUI &kp LSHFT>; };
-        aero_5: aero_5 { compatible = "zmk,behavior-macro"; #binding-cells = <0>;
-            bindings = <&macro_press &kp LCTRL &kp LALT &kp LGUI &kp LSHFT>
-                      , <&macro_tap &kp N5>
-                      , <&macro_release &kp LCTRL &kp LALT &kp LGUI &kp LSHFT>; };
-        aero_6: aero_6 { compatible = "zmk,behavior-macro"; #binding-cells = <0>;
-            bindings = <&macro_press &kp LCTRL &kp LALT &kp LGUI &kp LSHFT>
-                      , <&macro_tap &kp N6>
-                      , <&macro_release &kp LCTRL &kp LALT &kp LGUI &kp LSHFT>; };
-        aero_7: aero_7 { compatible = "zmk,behavior-macro"; #binding-cells = <0>;
-            bindings = <&macro_press &kp LCTRL &kp LALT &kp LGUI &kp LSHFT>
-                      , <&macro_tap &kp N7>
-                      , <&macro_release &kp LCTRL &kp LALT &kp LGUI &kp LSHFT>; };
-        aero_8: aero_8 { compatible = "zmk,behavior-macro"; #binding-cells = <0>;
-            bindings = <&macro_press &kp LCTRL &kp LALT &kp LGUI &kp LSHFT>
-                      , <&macro_tap &kp N8>
-                      , <&macro_release &kp LCTRL &kp LALT &kp LGUI &kp LSHFT>; };
-        aero_9: aero_9 { compatible = "zmk,behavior-macro"; #binding-cells = <0>;
-            bindings = <&macro_press &kp LCTRL &kp LALT &kp LGUI &kp LSHFT>
-                      , <&macro_tap &kp N9>
-                      , <&macro_release &kp LCTRL &kp LALT &kp LGUI &kp LSHFT>; };
-
         scr_full: screenshot_full {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
@@ -131,7 +83,7 @@
         // Right middle thumb = &mo SYM
         // Both middle thumbs tapped together → NAV (combo)
         // Inner thumbs = SPACE (left) / ENTER (right)
-        // Right outer thumb = Hyper (native ZMK)
+        // Right outer thumb = Alt (AeroSpace modifier: Alt + h/j/k/l etc.)
         // ══════════════════════════════════════════════════════
         qwerty_layer {
             display-name = "QWERTY";
@@ -142,8 +94,8 @@
 &kp LSHFT  &kp A  &kp S  &kp D  &kp F  &kp G  &trans   &trans  &trans &kp H  &kp J  &kp K      &kp L    &kp SEMI  &kp SQT
 // Row 2: 12 alpha + 2 encoder
 &kp LCTRL  &kp Z  &kp X  &kp C  &kp V  &kp B  &trans          &trans  &kp N  &kp M  &kp COMMA  &kp DOT  &kp FSLH  &kp ESC
-// Thumbs: CMD | NUM | SPC    ENT | SYM | Hyper
-                   &kp LGUI  &mo NUM  &kp SPACE   &kp RET  &mo SYM  &hyper
+// Thumbs: CMD | NUM | SPC    ENT | SYM | Alt
+                   &kp LGUI  &mo NUM  &kp SPACE   &kp RET  &mo SYM  &kp LALT
             >;
         };
 
@@ -156,7 +108,7 @@
 &kp TAB    &kp Q  &kp W  &kp F  &kp P  &kp B           &trans         &kp J  &kp L  &kp U      &kp Y    &kp SEMI  &kp BSPC
 &kp LSHFT  &kp A  &kp R  &kp S  &kp T  &kp G  &trans   &trans  &trans &kp M  &kp N  &kp E      &kp I    &kp O     &kp SQT
 &kp LCTRL  &kp Z  &kp X  &kp C  &kp D  &kp V  &trans          &trans  &kp K  &kp H  &kp COMMA  &kp DOT  &kp FSLH  &kp ESC
-                    &kp LGUI  &mo NUM  &kp SPACE   &kp RET  &mo SYM  &hyper
+                    &kp LGUI  &mo NUM  &kp SPACE   &kp RET  &mo SYM  &kp LALT
             >;
         };
 
@@ -167,7 +119,7 @@
             display-name = "NUM";
             bindings = <
 &trans  &kp N1    &kp N2   &kp N3  &kp N4  &kp N5          &trans         &kp N6  &kp N7  &kp N8  &kp N9  &kp N0  &trans
-&trans  &aero_1   &aero_2  &aero_3 &aero_4 &aero_5 &trans  &trans  &trans &aero_6 &aero_7 &aero_8 &aero_9 &trans  &trans
+&trans  &none     &none    &none   &none   &none   &trans  &trans  &trans &none   &none   &none   &none   &trans  &trans
 &trans  &scr_full &scr_sel &scr_rec &trans  &trans  &trans         &trans  &trans  &trans  &trans  &trans  &trans  &trans
                             &trans  &trans  &trans                          &trans  &trans  &trans
             >;
@@ -191,14 +143,15 @@
         //
         // AeroSpace workspace switching — mnemonic key positions:
         //   Left top:  ws:1  ws:2  ws:3  ws:R  ws:T
-        //   Left home: bk-fth ws:S  ---  lyt↔  lyt|
+        //   Left home: bk-fth ws:S  ---  accordion  tiles
         //   Left bot:  rsz-  rsz+  ws:C  mv-ws→mon  ws:B
         //   Right top: ws:0  HOME  UP    ws:O  ws:P  DEL
         //   Right home: PG_DN ←    ↓     →    PG_UP del-word
         //   Right bot:  ws:N  ws:M  ---   ---   ---
         //
         // Shift compounds naturally: shift + ws:X → move-node-to-workspace X
-        // Ctrl compounds:            ctrl  + ←/→  → focus-monitor left/right
+        // Arrows are IJKL (↑ on I, ← ↓ → on J K L). For focus/move/monitor,
+        // use the Alt thumb on the base layer: Alt + h/j/k/l, +shift, +ctrl.
         // ══════════════════════════════════════════════════════
         nav_layer {
             display-name = "NAV";
@@ -206,7 +159,7 @@
 // Row 0
 &trans  &kp LA(N1)     &kp LA(N2)     &kp LA(N3)  &kp LA(R)      &kp LA(T)        &trans         &kp LA(N0)  &kp HOME  &kp UP    &kp LA(O)  &kp LA(P)  &kp DEL
 // Row 1
-&trans  &kp LA(TAB)    &kp LA(S)      &trans      &kp LA(COMMA)  &kp LA(SLASH)    &trans  &trans  &trans     &kp PG_DN &kp LEFT  &kp DOWN   &kp RIGHT  &kp PG_UP  &kp LA(BSPC)
+&trans  &kp LA(TAB)    &kp LA(S)      &none       &kp LA(COMMA)  &kp LA(SLASH)    &trans  &trans  &trans     &kp PG_DN &kp LEFT  &kp DOWN   &kp RIGHT  &kp PG_UP  &kp LA(BSPC)
 // Row 2
 &trans  &kp LA(MINUS)  &kp LA(EQUAL)  &kp LA(C)   &kp LA(LS(TAB))  &kp LA(B)     &trans          &trans     &kp LA(N) &kp LA(M) &trans     &trans     &trans     &trans
 // Thumbs
