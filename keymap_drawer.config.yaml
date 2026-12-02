@@ -1,18 +1,29 @@
 parse_config:
   parse_config:
   raw_binding_map:
-    "&aero_1": "WS1"
-    "&aero_2": "WS2"
-    "&aero_3": "WS3"
-    "&aero_4": "WS4"
-    "&aero_5": "WS5"
-    "&aero_6": "WS6"
-    "&aero_7": "WS7"
-    "&aero_8": "WS8"
-    "&aero_9": "WS9"
+    "&kp LA(N1)": {t: "ws 1", h: "⇧ move"}
+    "&kp LA(N2)": {t: "ws 2", h: "⇧ move"}
+    "&kp LA(N3)": {t: "ws 3", h: "⇧ move"}
+    "&kp LA(N0)": {t: "ws 0", h: "⇧ move"}
+    "&kp LA(R)": {t: "ws R", h: "⇧ move"}
+    "&kp LA(T)": {t: "ws T", h: "⇧ move"}
+    "&kp LA(S)": {t: "ws S", h: "⇧ move"}
+    "&kp LA(C)": {t: "ws C", h: "⇧ move"}
+    "&kp LA(B)": {t: "ws B", h: "⇧ move"}
+    "&kp LA(O)": {t: "ws O", h: "⇧ move"}
+    "&kp LA(P)": {t: "ws P", h: "⇧ move"}
+    "&kp LA(N)": {t: "ws N", h: "⇧ move"}
+    "&kp LA(M)": {t: "ws M", h: "⇧ move"}
+    "&kp LA(TAB)": {t: "ws ⇄", h: "back"}
+    "&kp LA(LS(TAB))": {t: "ws→mon", h: "next"}
+    "&kp LA(COMMA)": "accord"
+    "&kp LA(SLASH)": "tiles"
+    "&kp LA(MINUS)": "rsz -"
+    "&kp LA(EQUAL)": "rsz +"
+    "&kp LA(BSPC)": "⌥⌫ word"
     "&scr_full": "⌘⇧3"
     "&scr_sel": "⌘⇧4"
-    "&hyper": "HYP"
+    "&kp LALT": {t: "⌥", h: "aero"}
     "&tx_left": "←p"
     "&tx_right": "→p"
     "&tx_up": "↑p"
@@ -105,21 +116,9 @@ parse_config:
     PG_DN: "PgD"
     HOME: "Home"
     END: "End"
-    # AeroSpace
-    aero_1: "WS1"
-    aero_2: "WS2"
-    aero_3: "WS3"
-    aero_4: "WS4"
-    aero_5: "WS5"
-    aero_6: "WS6"
-    aero_7: "WS7"
-    aero_8: "WS8"
-    aero_9: "WS9"
     # Screenshots
     scr_full: "⌘⇧3"
     scr_sel: "⌘⇧4"
-    # Hyper
-    hyper: "HYP"
     # Tmux pane nav
     tx_left: "←p"
     tx_right: "→p"

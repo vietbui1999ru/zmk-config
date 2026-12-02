@@ -30,9 +30,9 @@
 |---|------|--------|---------|
 | 0 | QWERTY | Default | Base typing layer |
 | 1 | COLEMAK | FN layer macro | Colemak-DH alpha swap |
-| 2 | NUM | Left mid thumb | Numbers + AeroSpace workspaces |
+| 2 | NUM | Left mid thumb | Numbers and screenshots |
 | 3 | SYM | Right mid thumb | All symbols and brackets |
-| 4 | NAV | Both mid thumbs together | Vim-style navigation + AeroSpace window mgmt |
+| 4 | NAV | Both mid thumbs together | IJKL arrows + one-hand AeroSpace shortcuts |
 | 5 | MEDIA | `Z+/` combo toggle | RGB, volume, mouse |
 | 6 | FN | `Q+P` combo toggle | Function keys, Bluetooth, system |
 
@@ -41,7 +41,7 @@
  
 ```
 Left:  [ CMD ]  [ NUM ]  [ SPACE ]
-Right: [ RET ]  [ SYM ]  [ HYPER ]
+Right: [ RET ]  [ SYM ]  [ ALT ]
 ```
 
 | Key | Action | Notes |
@@ -51,9 +51,28 @@ Right: [ RET ]  [ SYM ]  [ HYPER ]
 | Left inner | `SPACE` | Pure key — no hold-tap |
 | Right inner | `RETURN` | Pure key — no hold-tap |
 | Right mid | `SYM` layer | Pure `&mo` — opens symbols |
-| Right outer | `HYPER` | Native ZMK macro (Ctrl+Alt+Gui+Shift) — used for AeroSpace |
+| Right outer | `ALT` (LALT) | Pure key. AeroSpace modifier, see the cheat sheet below |
  
  
+## AeroSpace cheat sheet
+
+Hold the right outer thumb (`ALT`). Then press the key. The keys match `~/.aerospace.toml`.
+
+| Keys | Action |
+|------|--------|
+| `ALT` + `h` / `j` / `k` / `l` | Focus window left / down / up / right |
+| `ALT` + `SHIFT` + `h` / `j` / `k` / `l` | Move window |
+| `ALT` + `CTRL` + `h` / `l` | Focus monitor left / right |
+| `ALT` + `CTRL` + `SHIFT` + `h` / `l` | Move window to monitor |
+| `ALT` + `[` / `]` | Previous / next workspace. `[` `]` are on SYM: press SYM and `ALT` together with the right thumb |
+| `ALT` + workspace letter or digit | Go to workspace (digits are on NUM) |
+| `ALT` + `SHIFT` + workspace key | Move window to workspace |
+| `ALT` + `TAB` | Last workspace |
+| `ALT` + `u` | Claude usage popup |
+| `ALT` + `SHIFT` + `a` | Service mode |
+
+The NAV layer has the same workspace and layout keys for one-hand use. Hold Shift with the left pinky to move the window. NAV does not have focus or move keys: use `ALT` + `h` / `j` / `k` / `l`.
+
 ## Combos
  
 | Combo | Keys | Action | Notes |
