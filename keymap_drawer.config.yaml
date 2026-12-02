@@ -116,21 +116,9 @@ parse_config:
     PG_DN: "PgD"
     HOME: "Home"
     END: "End"
-    # AeroSpace
-    aero_1: "WS1"
-    aero_2: "WS2"
-    aero_3: "WS3"
-    aero_4: "WS4"
-    aero_5: "WS5"
-    aero_6: "WS6"
-    aero_7: "WS7"
-    aero_8: "WS8"
-    aero_9: "WS9"
     # Screenshots
     scr_full: "⌘⇧3"
     scr_sel: "⌘⇧4"
-    # Hyper
-    hyper: "HYP"
     # Tmux pane nav
     tx_left: "←p"
     tx_right: "→p"
