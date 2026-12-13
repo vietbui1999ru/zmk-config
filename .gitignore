@@ -2,3 +2,5 @@
 .claude/
 .pi/
 .serena/
+firmware-github-artifact/
+*.zip
